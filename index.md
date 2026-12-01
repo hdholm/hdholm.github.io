@@ -6,6 +6,7 @@ page.  You are probably actually looking for one of the following things:
 
 - [***BreadSched***](https://hdholm.github.io/BreadSched/) A household financial management application;
 - [***The Solutions Are Known Blog***](https://holmgrown.com/tsak/) Howard Holm's Blog;
+- [***hdholm GitHub***](https://github.com/hdholm/) code repositories;
 
 and possibly, although it's mostly abandoned:
 
